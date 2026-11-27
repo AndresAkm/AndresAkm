@@ -2,9 +2,9 @@
 
 # Jaime Andrés Parra Sánchez (`Andrxss`)
 
-**Junior Full-Stack Developer · Web & Mobile · CLI Tooling**
+**Desarrollador Full-Stack Junior · Web & Móvil · Herramientas CLI**
 
-`SENA` Software Development · Building full-stack e-commerce platforms, cross-platform mobile apps, and interactive web UIs.
+Formación en Desarrollo de Software (`SENA`) · Construyendo plataformas e-commerce full-stack, apps móviles multiplataforma e interfaces web interactivas.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaime-andrés-parra-sanchez-365586378)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaym3gd2431@gmail.com)
@@ -14,51 +14,51 @@
 
 ---
 
-## What I actually do
+## Lo que realmente hago
 
-I'm a Junior Full-Stack Developer trained in Software Development at **SENA** (Colombia), focused on building end-to-end applications — from relational and NoSQL database architecture to responsive interfaces and terminal utilities.
+Soy Desarrollador Full-Stack Junior formado en Desarrollo de Software en el **SENA** (Colombia), enfocado en construir aplicaciones de principio a fin: desde la arquitectura de bases de datos relacionales y NoSQL hasta interfaces responsivas y utilidades de terminal.
 
-- **Full-Stack Web & Mobile** — End-to-end development with Python/Django, Node.js, React, and Flutter
-- **Database Engineering** — Schema design, querying, and implementation across MySQL, MariaDB, and MongoDB (certified in SENA specialized courses)
-- **Payment & API Integration** — Implementing real-world checkout flows (Wompi), REST APIs, and cross-platform data sync
-- **UI & Terminal Tooling** — Crafting stylized web interfaces with Tailwind CSS & Framer Motion alongside lightweight CLI tools
+- **Desarrollo Web y Móvil Full-Stack** — Soluciones completas con Python/Django, Node.js, React y Flutter
+- **Ingeniería de Bases de Datos** — Diseño de esquemas, consultas e implementación en MySQL, MariaDB y MongoDB (certificado en cursos especiales del SENA)
+- **Integración de Pagos y APIs** — Implementación de pasarelas de pago reales (Wompi), APIs REST y sincronización multiplataforma
+- **UI y Herramientas CLI** — Interfaces web estilizadas con Tailwind CSS y Framer Motion junto con utilidades ligeras para consola
 
 ---
 
-## What I'm working on
+## En lo que estoy trabajando
 
-| Project | What it is |
+| Proyecto | Qué es |
 |---|---|
-| **Carely** | Full-stack personal care e-commerce platform (Django, Node.js, MySQL, MongoDB) with Wompi payment integration and a companion Flutter mobile app |
-| **ani-esp** | Multi-file terminal CLI tool for searching and streaming anime directly from the console |
-| **andrxsportfolio** | Personal developer portfolio built with React, Tailwind CSS 4, and Framer Motion, inspired by the *Persona 3 Reload* UI |
+| **Carely** | Plataforma e-commerce full-stack de cuidado personal (Django, Node.js, MySQL, MongoDB) con integración de pagos Wompi y app móvil complementaria en Flutter |
+| **ani-esp** | Herramienta CLI multi-archivo para buscar y ver anime directamente desde la terminal |
+| **andrxsportfolio** | Portafolio personal de desarrollador construido con React, Tailwind CSS 4 y Framer Motion, inspirado en la interfaz de *Persona 3 Reload* |
 
 ---
 
-## Tech & Tools
+## Tecnologías y Herramientas
 
-**Languages**
+**Lenguajes**
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-**Frontend & Mobile**
+**Frontend y Móvil**
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat&logo=bootstrap&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 
-**Backend & Databases**
+**Backend y Bases de Datos**
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
 
-**Tools & Environments**
+**Herramientas y Entornos**
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
