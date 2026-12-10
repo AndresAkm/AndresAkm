@@ -2,7 +2,7 @@
 
 # Jaime Andrés Parra Sánchez (`Andrxss`)
 
-**Desarrollador Full-Stack Junior · Web & Móvil · Herramientas CLI**
+**Desarrollador Full-Stack · Web & Móvil · Herramientas CLI**
 
 Formación en Desarrollo de Software (`SENA`) · Construyendo plataformas e-commerce full-stack, apps móviles multiplataforma e interfaces web interactivas.
 
